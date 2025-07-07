@@ -24,7 +24,7 @@ To create a new setting, follow these steps:
 7. Once setup is complete, click "Save Setting" to save the settings.
 8. Saved control settings will be listed in tabular form for further modification or deletion.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/custom_control/cc10.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/custom_control/cc02.png)
 
 
 # How to Customize Scenes
