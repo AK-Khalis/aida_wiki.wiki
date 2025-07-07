@@ -69,7 +69,7 @@ To delete a custom control setting in Aida, follow these simple steps:
 2. **Click the Delete Icon**: Identify the setting you want to remove, and click on the delete (trash) icon associated with it.
 3. **Confirm Deletion**: Upon clicking the delete icon, a confirmation pop-up will appear.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/custom_control/cc14.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/custom_control/cc10.png)
 
 4. **Click OK**: To proceed with the deletion, click the "OK" button in the confirmation pop-up.
 
