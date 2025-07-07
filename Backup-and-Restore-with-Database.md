@@ -8,7 +8,7 @@ aida provides a convenient feature allowing admin users to perform backups of th
 1. **Navigate to aida Settings Page:**
    - Go to the aida settings page where various configuration options are available.
 
-![Image](https://github.com/AK-Khalis/aida-wiki/main/bu_re/bu_re01.png)
+![Image](https://github.com/AK-Khalis/aida-wiki/main/blob/bu_re/bu_re01.png)
 
 2. **Click Save Database Backup Button:**
    - Locate and click on the "Save Database Backup" button. This initiates the process of creating a backup of the aida instance database.
