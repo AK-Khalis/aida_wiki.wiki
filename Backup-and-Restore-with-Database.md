@@ -13,43 +13,43 @@ aida provides a convenient feature allowing admin users to perform backups of th
 2. **Click Save Database Backup Button:**
    - Locate and click on the "Save Database Backup" button. This initiates the process of creating a backup of the aida instance database.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/backup_restore/bu_re02.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/bu_re/bu_re02.png)
 
 3. **Specify File Name:**
    - A popup will appear, prompting the user to specify a file name for the database backup.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/backup_restore/bu_re03.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/bu_re/bu_re03.png)
 
 4. **Download Location:**
    - Once the file name is specified, the backup file will be generated and automatically downloaded to the user's computer. 
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/backup_restore/bu_re04.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/bu_re/bu_re04.png)
 
    - Check your browser's download location for the saved file.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/backup_restore/bu_re05.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/bu_re/bu_re05.png)
 
 ## How to Restore from a Backup File?
 
 1. **Access aida Settings Page:**
    - Visit the aida settings page where various configurations are managed.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/backup_restore/bu_re01.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/bu_re/bu_re01.png)
 
 2. **Click Restore from Local DB Button:**
    - Locate and click on the "Restore from Local DB" button. This signals the intent to restore the aida instance from a locally stored database backup file.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/backup_restore/bu_re06.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/bu_re/bu_re06.png)
 
 3. **Upload File:**
    - A popup will appear, allowing the user to upload the previously downloaded database backup file.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/backup_restore/bu_re07.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/bu_re/bu_re07.png)
 
 4. **Initiate Restore:**
    - Select and upload the backup file. The system will initiate the restore process, which may take some time depending on the size of the database.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/backup_restore/bu_re08.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/bu_re/bu_re08.png)
 
 ### Important Note: Restore from File
 
