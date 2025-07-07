@@ -6,11 +6,11 @@ To map clusters and controls for the mobile UI, follow these steps:
 
 1. Navigate to the Mobile UI Control Map menu under Configuration in the sidebar.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/mobile_ui_dashboard/01.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/mobile_ui_dashboard/s01.png)
 
 2. This will direct you to the MOBILE UI - CLUSTERS AND CONTROLS MAPPING page.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/mobile_ui_dashboard/02.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/mobile_ui_dashboard/s02.png)
 
 3. Here, users can set controls against each cluster from the provided list.
 
