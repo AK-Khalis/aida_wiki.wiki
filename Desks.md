@@ -1,5 +1,5 @@
 ## Introduction
-Welcome to the cutting-edge world of Power over Ethernet (PoE) desks, a transformative solution presented by MHT Technologies. In this documentation, we explore the innovative integration of PoE technology into modern workspace design, offering a seamless, clutter-free, and efficient work environment.
+Welcome to the cutting-edge world of Power over Ethernet (PoE) desks, a transformative solution presented by aida Technologies. In this documentation, we explore the innovative integration of PoE technology into modern workspace design, offering a seamless, clutter-free, and efficient work environment.
 
 What is PoE?
 Power over Ethernet is a technology that enables electrical power to be passed along with data over standard Ethernet cabling. This allows a single cable to provide both data connection and electric power to devices such as wireless access points, IP cameras, and, in our case, sophisticated office desks.
