@@ -97,7 +97,7 @@ Regular users can only view desks and their status.
 
 5. Click "Save" to add the new desk and display a marker representing the desk on the floor.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/desks/desk11.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/desks/desk10_01.png)
 
 ## 2.2 How to modify Desk Info
 
