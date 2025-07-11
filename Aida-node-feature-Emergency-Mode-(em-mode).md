@@ -44,7 +44,7 @@ Super Admins can configure the default Emergency Mode Waiting Time and Emergency
 
 1. Navigate to the **Aida Settings** page by selecting **Configuration → Aida Settings** from the side menu.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/emmode/em03.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/emmode/emo3.png)
 
 2. **Set Default Emergency Time Value**:
    - Enter the desired value in the **Default Emergency Time** field.
