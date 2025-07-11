@@ -14,7 +14,7 @@ There are 3 types of communication methods available. These selections are avail
 * Step 3: Enter the appropriate broadcast IP address in the text box provided.
 * Step 4: Once the broadcast IP address is entered and validated, then click the "Save" button to save the communication method.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/multicast/mc01.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/multicast/mc01.png)
 
 
 ## Set Multicast
@@ -25,9 +25,9 @@ There are 3 types of communication methods available. These selections are avail
 * Step 4: Once the multicast IP address is entered and validated, then click the "Save" button to save the communication method.
 Once multicast method selection is saved, all active clusters in the system are assigned a multicast address, starting with the multicast IP address provided during the save. The assignments are visible by clicking the "View Cluster IP" link that appears.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/multicast/mc02.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/multicast/mc02.png)
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/multicast/mc03.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/multicast/mc03.png)
 
 ## Set Unicast
 Step 1: Select "Unicast" as communication method from dropdown.
@@ -43,6 +43,6 @@ if Broadcast is the selected communication method, all communication with node w
 ## View Coap Log
 The coap requests are logged into the database and are visible via a new functionality called Coap Log which is available under the Management menu.
 
-![Image](https://github.com/AK-Khalis/mht-inx-wiki/blob/main/multicast/mc04.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/multicast/mc04.png)
 
 There is a date selection and user selection available to filter and fetch the log data. Also one can search for specific keywords within the results.
