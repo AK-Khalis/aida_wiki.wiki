@@ -2,7 +2,7 @@
 
 Luum devices are a vital component of the Aida system, providing advanced control and monitoring capabilities for various applications. These third-party devices enhance the functionality of Aida by allowing users to manage multiple ports and channels seamlessly. This guide provides a comprehensive overview of Luum devices, their integration with Aida, and step-by-step instructions for adding, editing, deleting, and controlling these devices.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/01.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/luum_01.png)
 
 ## Luum Devices Overview
 
@@ -19,12 +19,12 @@ To integrate a new Luum device into the Aida system, follow these steps:
 1. **Navigate to Luum Setup:**
    - Go to `Luum` > `Luum Setup` in the navigation sidebar.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/02.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/01.png)
    
 2. **Add New Device:**
    - Click the `Add New Luum Device` button.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/03.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/02.png)
 
    - A popup modal window will appear.
 
@@ -36,21 +36,21 @@ To integrate a new Luum device into the Aida system, follow these steps:
      - Password (default: password)
      - Number of ports
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/04.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/03.png)
 
 4. **Map Ports with Clusters:**
    - Assign ports to clusters as needed.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/05.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/04.png)
 
 5. **Save the Device:**
    - Click the `Save` button to add the Luum device to Aida.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/06.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/05.png)
 
    - The device will be listed on the screen.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/07.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/06.png)
 
 ## Editing a Luum Device
 
@@ -62,11 +62,11 @@ To modify an existing Luum device, follow these steps:
 2. **Edit Device:**
    - Click the edit icon (pencil icon) next to the device you want to edit.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/08.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/07.png)
 
    - A popup modal window will appear.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/09.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/08.png)
 
 3. **Make Modifications:**
    - Update the necessary details.
@@ -74,7 +74,7 @@ To modify an existing Luum device, follow these steps:
 4. **Save Changes:**
    - Click the `Save` button to apply the changes.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/10.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/09.png)
 
    - The device listing will be updated accordingly.
 
@@ -88,11 +88,11 @@ To remove a Luum device from the Aida system, follow these steps:
 2. **Delete Device:**
    - Click the delete icon (trash icon) next to the device you want to remove.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/11.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/10.png)
 
    - A confirmation popup will appear.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/12.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/11.png)
 
 3. **Confirm Deletion:**
    - Confirm the deletion.
@@ -105,21 +105,21 @@ To control a Luum device and adjust its channels, follow these steps:
 1. **Navigate to Luum Control:**
    - Go to `Luum` > `Luum Control` in the navigation sidebar.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/13.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/12.png)
 
 2. **Select Target Device and Channel:**
    - Choose the device and the specific channel you want to control.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/14.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/13.png)
 
 3. **Adjust Settings:**
    - Set the desired fade time using the slider.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/15.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/14.png)
 
    - Set the desired dim level using the slider.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/16.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/luum/15.png)
 
    - The connected light dim level will change according to the settings for the selected channel.
 
