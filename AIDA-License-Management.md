@@ -45,7 +45,7 @@ To manage licenses for cloud-based AIDA instances, follow these steps:
 
    - License details will also be sent to your registered and notification email addresses.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/aida-license/007.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/aida-license/009.png)
 
 ---
 
@@ -70,7 +70,7 @@ To activate an AIDA instance running on-premise:
 5. **Enter License Details**  
    Once you've received the license key via email (created through the License Manager portal), paste it into the activation form.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/aida-license/007.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/aida-license/009.png)
 
 6. **Complete Setup**  
    Submit the license details to activate your on-premise instance.
