@@ -38,7 +38,7 @@ The system uses smart algorithms to decide the optimal position for the shades b
 
 - **Temperature Optimization**: The shades may automatically lower if the room temperature exceeds a certain threshold, especially if the sun is shining directly into the room.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/ShadeAutomationDiagram.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/01.png)
 
 ### Integration with Other Systems
 
@@ -52,11 +52,11 @@ Shade automation can be part of a broader smart home or building management syst
 
 1. Navigate to **Instance Setup** under the management section in the sidebar menu.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/module/01.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/02.png)
 
 2. Locate the **Shade Automation toggler**.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/module/02.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/03.png)
 
 3. Toggle the switch On/Off to enable or disable the Shade Automation module.
 
@@ -66,51 +66,51 @@ Shade automation can be part of a broader smart home or building management syst
 
 1. Go to **Sensor Mapping** under the Shade Automation section in the sidebar menu.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/mapping/01.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/04.png)
 
 2. View all existing configuration mappings.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/mapping/02.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/05.png)
 
 3. Click on **Add shade automation mapping** to create a new mapping.
 4. In the popup window, enter the mapping name and select the cluster.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/mapping/03.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/06.png)
 
 5. Based on the cluster selection, add the relevant sensors by selecting the node and input connected to the sensor.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/mapping/04.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/07.png)
 
 6. Configure the sensor settings, including the frequency of data transmission.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/mapping/05.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/08.png)
 
 7. If there is no outdoor light sensor, toggle the **Apply weather data** option to ON and set up the Weather API.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/mapping/06.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/09.png)
 
 8. Click the **Save** button to finalize the sensor mapping.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/mapping/07.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/10.png)
 
 
 ## How to Edit Shade Automation Sensor Mapping
 
 1. Navigate to **Sensor Mapping** under the Shade Automation section.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/mapping/01.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/11.png)
 
 2. View all existing mappings.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/mapping/02.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/12.png)
 
 3. Click the **Edit** icon next to the desired mapping.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/mapping/08.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/13.png)
 
 4. Make the necessary changes in the popup window.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/mapping/09.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/14.png)
 
 5. Click **Save** to update the sensor mapping.
 
@@ -118,19 +118,19 @@ Shade automation can be part of a broader smart home or building management syst
 
 1. Go to **Sensor Mapping** under the Shade Automation section.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/mapping/01.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/15.png)
 
 2. View the list of all mappings.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/mapping/02.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/16.png)
 
 3. Click the **Delete** icon next to the mapping you wish to remove.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/mapping/10.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/17.png)
 
 4. Confirm the deletion in the popup window by clicking **OK**.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/mapping/11.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/18.png)
 
 
 # Configuration setup of Shade Automation
@@ -139,23 +139,23 @@ Shade automation can be part of a broader smart home or building management syst
 
 1. Navigate to **Setup** under the Shade Automation section in the sidebar menu.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/configure/01.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/19.png)
 
 2. View all existing configuration settings.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/configure/02e1.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/20.png)
 
 3. Click on **Add shade automation mapping** to create a new configuration.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/configure/02e2.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/21.png)
 
 4. In the popup window, enter the settings name and select the target clusters.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/configure/03e.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/22.png)
 
 5. Configure the sensors and other parameters as required.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/configure/04e.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/23.png)
 
 6. Click **Save** to finalize the settings.
 
@@ -163,19 +163,19 @@ Shade automation can be part of a broader smart home or building management syst
 
 1. Go to **Setup** under the Shade Automation section.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/configure/01.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/24.png)
 
 2. View all configuration settings.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/configure/02e1.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/25.png)
 
 3. Click the **Edit** icon next to the desired configuration.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/configure/05e1.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/26.png)
 
 4. Make the necessary changes in the popup window.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/configure/06e.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/27.png)
 
 5. Click **Save** to update the configuration.
 
@@ -183,19 +183,19 @@ Shade automation can be part of a broader smart home or building management syst
 
 1. Navigate to **Setup** under the Shade Automation section.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/configure/01.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/28.png)
 
 2. View the list of all configurations.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/configure/02e1.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/29.png)
 
 3. Click the **Delete** icon next to the configuration you wish to remove.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/configure/07e1.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/30.png)
 
 4. Confirm the deletion by clicking **OK** in the popup window.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/configure/08.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/31.png)
 
 
 
@@ -218,19 +218,19 @@ To enable the AI automation feature, follow these steps:
 
 1. Navigate to the **Setup** section under **Shade Automation**.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/configure/01.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/32.png)
 
 2. Click the **Enable AI Automation** button located in the top-right corner.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/configure/sai02.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/33.png)
 
 3. A confirmation modal will appear.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/configure/sai04.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/34.png)
 
 4. Click the **Continue** button to enable the AI feature in Shade Automation.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/configure/02e1.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/35.png)
 
 ## How to Disable AI Features in Shade Automation?
 
@@ -238,15 +238,15 @@ If you want to disable the AI automation feature:
 
 1. Navigate to the **Setup** section under **Shade Automation**.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/configure/01.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/36.png)
 
 2. Click the **Enabled AI Automation** button located in the top-right corner.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/configure/sai03.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/37.png)
 
 3. The system will disable the AI feature in Shade Automation.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/configure/sai01.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/38.png)
 
 The AI feature in Shade Automation brings advanced light management capabilities, offering an efficient way to balance indoor light conditions while optimizing shade movement. With automatic learning from previous adjustments, this feature improves over time, providing an evolving and smarter solution. Users have the flexibility to easily enable or disable the feature depending on their preferences.
 
@@ -262,13 +262,13 @@ To access the Shade Automation Log:
 1. **Navigate to the Shade Automation Log**:
    - Go to **Shade Automation ⇒ Log** from the sidebar.
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/log/01.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/39.png)
 
    - The log records will be displayed.
 
 2. **Understanding the Log Records**:
 
-![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/log/02.png)
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/shade-automation/40.png)
 
    - The log provides a comprehensive record of shade automations that have occurred in the last 24 hours.
    - Users can identify which shade automation was triggered and in which cluster it occurred.
