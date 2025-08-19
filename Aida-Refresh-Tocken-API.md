@@ -59,3 +59,16 @@ x-powered-by: PHP/7.3.33
 - Use the `refresh_token` received during authentication to get a new `auth_token`.
 - The `auth_token` returned here should be used in subsequent API calls until it expires.
 - If the refresh token is invalid or expired, you will need to re-authenticate.
+
+## 📘 Note
+
+For more details, users can check the built-in Swagger documentation available in the AIDA application:
+
+```
+http://<base_url>/aida/api/api-docs.php
+```
+
+### 🔹 Sample Test Instructions with Swagger  
+You can also refer to the sample usage guide here:  
+[Swagger UI Documentation Guide](https://github.com/AK-Khalis/aida_wiki/wiki/Aida-API-documentation-with-swagger-ui)
+
