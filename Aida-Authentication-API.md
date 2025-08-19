@@ -75,3 +75,16 @@ curl -X 'POST'   'http://<base_url>/api/authenticate'   -H 'accept: application/
   ```
 - The `refresh_token` can be used to obtain a new `auth_token` when it expires.
 - Tokens are time-bound and will expire at the `tokenExpiresOn` timestamp.
+
+## 📘 Note
+
+For more details, users can check the built-in Swagger documentation available in the AIDA application:
+
+```
+http://<base_url>/aida/api/api-docs.php
+```
+
+### 🔹 Sample Test Instructions with Swagger  
+You can also refer to the sample usage guide here:  
+[Swagger UI Documentation Guide](https://github.com/AK-Khalis/aida_wiki/wiki/Aida-API-documentation-with-swagger-ui)
+
