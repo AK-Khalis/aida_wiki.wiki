@@ -8,7 +8,7 @@ This API is used to authenticate a user and retrieve an `auth_token` and `refres
 
 **POST**  
 ```
-http://<base_url>/api/authenticate
+http://<base_url>/aida/api/authenticate
 ```
 
 ---
@@ -31,7 +31,7 @@ Content-Type: application/json
 
 ### Example cURL
 ```bash
-curl -X 'POST'   'http://<base_url>/api/authenticate'   -H 'accept: application/json'   -H 'Content-Type: application/json'   -d '{
+curl -X 'POST'   'http://<base_url>/aida/api/authenticate'   -H 'accept: application/json'   -H 'Content-Type: application/json'   -d '{
     "username": "123456",
     "password": "password"
   }'
