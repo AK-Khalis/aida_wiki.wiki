@@ -2,7 +2,7 @@
 
 ## **Endpoint**
 ```
-POST http://<base_url>/api/refreshToken
+POST http://<base_url>/aida/api/refreshToken
 ```
 
 ## **Request Headers**
@@ -20,7 +20,7 @@ Content-Type: application/json
 
 ## **cURL Example**
 ```bash
-curl -X 'POST'   'http://<base_url>/api/refreshToken'   -H 'accept: application/json'   -H 'Content-Type: application/json'   -d '{
+curl -X 'POST'   'http://<base_url>/aida/api/refreshToken'   -H 'accept: application/json'   -H 'Content-Type: application/json'   -d '{
     "refresh_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9..."
   }'
 ```
