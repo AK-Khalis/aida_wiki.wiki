@@ -48,10 +48,6 @@ Users must subscribe to the SNS topic to receive alert emails.
 
 ## 🛠️ How to Create an Email Subscription
 
-![AWS SNS Create Subscription](images/aws-sns-create-subscription.png)
-![AWS SNS Email Protocol](images/aws-sns-email-protocol.png)
-![AWS SNS Confirmation Email](images/aws-sns-confirmation-email.png)
-
 ### Steps
 
 1. Open AWS SNS Console
@@ -60,14 +56,22 @@ Users must subscribe to the SNS topic to receive alert emails.
    AlertEmail-<ContractID>
    ```
 3. Click Create subscription
+
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/alertsns/02.png)
+
 4. Set values:
    - Protocol: Email
    - Endpoint: User email ID
+
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/alertsns/03.png)
+
 5. Click Create subscription
 
 ---
 
 ## 📩 Email Confirmation
+
+![Image](https://github.com/AK-Khalis/aida_wiki/blob/main/alertsns/04.png)
 
 - AWS sends a confirmation email to the user
 - User must click Confirm subscription
