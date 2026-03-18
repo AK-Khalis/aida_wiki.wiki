@@ -42,7 +42,7 @@
   <tr>
     <td>E</td>
     <td>Desired Power</td>
-    <td>[E],[Power] or [D]<br><ul><li>E - Enabled</li><li>D - Disabled</li></ul></td>
+    <td>[E],[Power] or [D]<br><br>Example:<br><ul><li>D</li><li>E,48</li></ul><br>V<ul><li>E - Enabled</li><li>D - Disabled</li></ul></td>
     <td>Desired power only for Regular nodes</td>
   </tr>
 
