@@ -24,7 +24,7 @@
   <tr>
     <td>C</td>
     <td>Node Type</td>
-    <td>CORE or REG or SUPER</td>
+    <td>CORE: CC/CV,Max Watt,Current,Voltage<br>Example:<br><ul><li>CC,20,5,12</li><li>CV,20,5,24</li></ul></td>
     <td>Use any one as per node type</td>
   </tr>
   <tr>
