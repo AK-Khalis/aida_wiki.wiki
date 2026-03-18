@@ -2,8 +2,8 @@
 
 ## Excel filling rule
 
-Column | Field | Rules | Description
---- | --- | --- | ---
-A | SlNo | Counting Number | For identify record
-B | Template Name | Unique name | Specify unique name
-C | Node Type | CORE or REG or SUPER | Use any one as per node type
+Column | Field | Rules | Description |
+--- | --- | --- | --- |
+A | SlNo | Counting Number | For identify record |
+B | Template Name | Unique name | Specify unique name |
+C | Node Type | CORE or REG or SUPER | Use any one as per node type |
