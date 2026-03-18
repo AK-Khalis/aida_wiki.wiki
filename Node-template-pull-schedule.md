@@ -24,20 +24,20 @@
   <tr>
     <td>C</td>
     <td>Node Type</td>
-    <td>CORE: CC/CV,Max Watt,Current,Voltage<br>Example:<br><ul><li>CC,20,5,12</li><li>CV,20,5,24</li></ul></td>
+    <td>CORE or REG or SUPER</td>
     <td>Use any one as per node type</td>
   </tr>
   <tr>
     <td rowspan="3">D</td>
     <td rowspan="3">Type</td>
-    <td>CORE or REG or SUPER</td>
+    <td>CORE: [CC/CV],[Max Watt],[Current],[Voltage]<br><br>Example:<br><ul><li>CC,20,5,12</li><li>CV,20,5,24</li></ul></td>
     <td rowspan="3">Use any one as per node type</td>
   </tr>
   <tr>
-    <td>CORE or REG or SUPER</td>
+    <td>REG: CC or CV,Voltage or DIS<br><br>Example:<br><ul><li>DIS</li><li>CC</li><li>CV,24</li></ul></td>
   </tr>
   <tr>
-    <td>CORE or REG or SUPER</td>
+    <td>SUPER: cc_cv or cc_cv,Voltage<br><br>Example:<br><ul><li>cc_cv</li><li>cc_cv,24</li></ul><br><br>Voltage is determined by the selected channel. It is required when any channel is configured as CV.</td>
   </tr>
 
 </table>
