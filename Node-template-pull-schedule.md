@@ -1,15 +1,5 @@
 # Node template pull schedule
 
-## Excel filling rule
-
-Column | Field | Rules | Description |
---- | --- | --- | --- |
-A | SlNo | Counting Number | For identify record |
-B | Template Name | Unique name | Specify unique name |
-C | Node Type | CORE or REG or SUPER | Use any one as per node type |
-
-
-
 ## Excel Filling Rule
 
 <table style="width:100%; border-collapse: collapse;">
@@ -25,4 +15,17 @@ C | Node Type | CORE or REG or SUPER | Use any one as per node type |
     <td>Counting Number</td>
     <td>For identify record</td>
   </tr>
+  <tr>
+    <td>B</td>
+    <td>Template Name</td>
+    <td>Unique name</td>
+    <td>Specify unique name</td>
+  </tr>
+  <tr>
+    <td>C</td>
+    <td>Node Type</td>
+    <td>CORE or REG or SUPER</td>
+    <td>Use any one as per node type</td>
+  </tr>
+
 </table>
