@@ -10,7 +10,19 @@ C | Node Type | CORE or REG or SUPER | Use any one as per node type |
 
 
 
-<div class="row">
-<div class="col">Column 1</div>
-<div class="col">Column 2</div>
-</div>
+## Excel Filling Rule
+
+<table style="width:100%; border-collapse: collapse;">
+  <tr>
+    <th>Column</th>
+    <th>Field</th>
+    <th>Rules</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>A</td>
+    <td>SlNo</td>
+    <td>Counting Number</td>
+    <td>For identify record</td>
+  </tr>
+</table>
