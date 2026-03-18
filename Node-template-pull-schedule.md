@@ -27,5 +27,17 @@
     <td>CORE or REG or SUPER</td>
     <td>Use any one as per node type</td>
   </tr>
+  <tr>
+    <td rowspan="3">D</td>
+    <td rowspan="3">Type</td>
+    <td>CORE or REG or SUPER</td>
+    <td rowspan="3">Use any one as per node type</td>
+  </tr>
+  <tr>
+    <td>CORE or REG or SUPER</td>
+  </tr>
+  <tr>
+    <td>CORE or REG or SUPER</td>
+  </tr>
 
 </table>
