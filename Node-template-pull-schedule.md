@@ -37,7 +37,7 @@
     <td>REG: CC or CV,Voltage or DIS<br><br>Example:<br><ul><li>DIS</li><li>CC</li><li>CV,24</li></ul></td>
   </tr>
   <tr>
-    <td>SUPER: cc_cv or cc_cv,Voltage<br><br>Example:<br><ul><li>cc_cv</li><li>cc_cv,24</li></ul><br><br>Voltage is determined by the selected channel. It is required when any channel is configured as CV.</td>
+    <td>SUPER: cc_cv or cc_cv,Voltage<br><br>Example:<br><ul><li>cc_cv</li><li>cc_cv,24</li></ul><br>Voltage is determined by the selected channel. It is required when any channel is configured as CV.</td>
   </tr>
 
 </table>
