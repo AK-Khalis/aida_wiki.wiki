@@ -308,7 +308,7 @@
 
 
 
-```markdown
+
 # Node Config Pull Schedules - Overview
 
 ## Purpose
