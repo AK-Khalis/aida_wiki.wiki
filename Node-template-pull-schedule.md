@@ -305,3 +305,38 @@
                     </tr>
                 </tbody>
             </table>
+
+
+
+```markdown
+# Node Config Pull Schedules - Overview
+
+## Purpose
+
+Use this page to manage schedule files for node configuration pull templates.
+
+## Main Screen
+
+The page shows a table with:
+
+- **Filename**
+- **Created**
+- **Actions**
+
+## Available Actions
+
+Depending on your permission, you can see:
+
+- **Import schedule**
+- **Download Template**
+- **View records** (eye icon)
+- **Download schedule data** (download icon)
+- **Re-populate template** (retweet icon)
+- **Delete schedule** (trash icon)
+
+## Permissions
+
+- Users with **Update Permission** can import, view, download, and re-populate.
+- Users with **Delete Permission** can delete schedule files.
+
+If you do not see certain buttons/icons, your role likely does not include the required permission.
