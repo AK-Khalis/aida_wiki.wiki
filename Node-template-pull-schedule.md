@@ -309,34 +309,193 @@
 
 
 
+# Node Config Pull Schedules
+
+This wiki explains how to use the **Node Config Pull Schedules** page for end-user operations.
+
+## Wiki Pages
+
+- [Node Config Pull Schedules - Overview](./Node-Config-Pull-Schedules-Overview.md)
+- [Import Node Config Pull Schedule](./Import-Node-Config-Pull-Schedule.md)
+- [Manage Node Config Pull Schedules](./Manage-Node-Config-Pull-Schedules.md)
+- [Edit Node Config Pull Schedule Entry](./Edit-Node-Config-Pull-Schedule-Entry.md)
+- [Node Config Pull Schedule - Troubleshooting](./Node-Config-Pull-Schedule-Troubleshooting.md)
+
+## Quick Start
+
+1. Go to **Node Config Pull Schedules**.
+2. Click **Download Template**.
+3. Fill the Excel sheet.
+4. Click **Import schedule** and upload the file.
+5. Select **Import Action**.
+6. Review validation preview and click **Import**.
+
+
 # Node Config Pull Schedules - Overview
 
 ## Purpose
 
-Use this page to manage schedule files for node configuration pull templates.
+Use this page to manage node configuration pull schedule files.
 
-## Main Screen
-
-The page shows a table with:
+## Main Table
 
 - **Filename**
 - **Created**
 - **Actions**
 
-## Available Actions
-
-Depending on your permission, you can see:
+## Available Actions (permission-based)
 
 - **Import schedule**
 - **Download Template**
 - **View records** (eye icon)
-- **Download schedule data** (download icon)
+- **Download schedule** (download icon)
 - **Re-populate template** (retweet icon)
 - **Delete schedule** (trash icon)
 
 ## Permissions
 
-- Users with **Update Permission** can import, view, download, and re-populate.
-- Users with **Delete Permission** can delete schedule files.
+- **Update Permission**: import/view/download/re-populate
+- **Delete Permission**: delete schedule
 
-If you do not see certain buttons/icons, your role likely does not include the required permission.
+
+
+# Import Node Config Pull Schedule
+
+## Step 1: Download Template
+
+- Click **Download Template**.
+- Fill values in the template file.
+- Save as `.xlsx` (or `.xls` if used in your environment).
+
+## Step 2: Upload File
+
+1. Click **Import schedule**.
+2. Select your Excel file.
+3. Wait for upload progress to complete.
+
+## Step 3: Choose Import Action
+
+Select one option:
+
+- **Replace current mapping** (`O`) - overwrites current mapping.
+- **Add to current mapping** (`A`) - appends to current mapping.
+
+## Step 4: Validate and Import
+
+1. Review preview table in upload modal.
+2. Fix any highlighted validation errors.
+3. Click **Import**.
+
+## Validation and Messages
+
+- Invalid type: **Not an accepted file type**
+- Invalid content: **Failed to accept node config schedule, Invalid import file**
+- Success: **Schedule imported successfully**
+- Failure: **Failed to import schedule**
+
+## Special Rule: Occupancy Input Channel
+
+When `Input Channel` is `OCC_LH`, optional low/high values may be included and are validated during import.
+
+
+
+# Manage Node Config Pull Schedules
+
+## View Records
+
+- Click the **eye icon** to expand a schedule row.
+- Detailed records appear in a child table.
+- Search/sort is available in the expanded records table.
+
+## Download Schedule Data
+
+- Click the **download icon** on a schedule row.
+- The system exports schedule data into an Excel file.
+- Filename is generated from the selected schedule.
+
+## Re-populate Template
+
+- Click the **retweet icon**.
+- Confirm prompt: **Do you wish to re-populate Template?**
+- On success, alert confirms completion.
+
+## Delete Schedule
+
+- Click the **trash icon**.
+- Confirm deletion.
+- On success, table refreshes automatically.
+
+
+# Edit Node Config Pull Schedule Entry
+
+## Open Editor
+
+1. Click **eye icon** for a schedule.
+2. In expanded table, click **pencil icon** on a record.
+3. **Edit Schedule Entry** modal opens.
+
+## Editable Fields
+
+- Template Name, Node Type, Type
+- Desired Power, Application, Emergency
+- Event Sending Mode, Input Connected
+- Logical Occupancy, Light Harvesting
+- CC Channel 1-8
+- Color Channel 1-8
+- Max W Channel 1-8
+- Fade Time Channel 1-8
+- Input Channel 1-8
+- Event Channel LH 1-8
+- Event Channel HL 1-8
+- Hold Time 1-8
+
+## Save
+
+1. Update fields.
+2. Click **Save**.
+3. If validation fails, errors show next to fields.
+4. If success, modal closes and records refresh.
+
+## Success/Failure
+
+- Success: **Schedule update successfully**
+- Failure: **Failed ...** (with backend validation message)
+
+
+
+# Node Config Pull Schedule - Troubleshooting
+
+## Common Issues
+
+### Not an accepted file type
+
+- Use Excel `.xlsx` template.
+- Re-save and upload again.
+
+### Invalid import file / Validation error
+
+- Review preview table.
+- Correct all rows marked with errors.
+- Retry import.
+
+### Import action not selected
+
+- Choose one:
+  - **Replace current mapping**
+  - **Add to current mapping**
+
+### Icons/buttons missing
+
+- Your account may not have required permissions (Update/Delete).
+
+### Imported but not visible
+
+- Ensure import completed successfully.
+- Refresh page/list.
+- Recheck selected import action.
+
+## Best Practices
+
+- Always start with latest template.
+- Keep a backup export before using **Replace current mapping**.
+- Use **Add to current mapping** for incremental updates.
