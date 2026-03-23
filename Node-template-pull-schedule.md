@@ -315,11 +315,11 @@ This wiki explains how to use the **Node Config Pull Schedules** page for end-us
 
 ## Wiki Pages
 
-- [[Node Config Pull Schedules - Overview]]
-- [[Import Node Config Pull Schedule]]
-- [[Manage Node Config Pull Schedules]]
-- [[Edit Node Config Pull Schedule Entry]]
-- [[Node Config Pull Schedule - Troubleshooting]]
+- [Node Config Pull Schedules - Overview](#node-config-pull-schedules---overview)
+- [Import Node Config Pull Schedule](#import-node-config-pull-schedule)
+- [Manage Node Config Pull Schedules](#manage-node-config-pull-schedules)
+- [Edit Node Config Pull Schedule Entry](#edit-node-config-pull-schedule-entry)
+- [Node Config Pull Schedule - Troubleshooting](#node-config-pull-schedule---troubleshooting)
 
 ## Quick Start
 
